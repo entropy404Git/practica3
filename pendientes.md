@@ -1,1 +1,2 @@
 - Revisar documentación de GitHub
+- Tarea mía 2
