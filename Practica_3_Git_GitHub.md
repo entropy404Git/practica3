@@ -1,4 +1,5 @@
-# https://github.com/entropy404Git/practicas1_2.git
+
+# https://github.com/entropy404Git/practica3.git
 
 
 # ITMA 2
@@ -756,4 +757,3 @@ El Pull Request número 2 fue fusionado correctamente en GitHub. Los cambios de 
 
 reforce el conocimiento sobre el uso de Git y GitHub, especialmente al trabajar con ramas, resolver conflictos y colaborar mediante repositorios remotos. También comprendí la importancia de utilizar Git Stash para guardar cambios temporalmente y de los Pull Requests para integrar modificaciones. Finalmente, pude aplicar lo aprendido en un ejercicio más completo, fortaleciendo mis habilidades para administrar proyectos utilizando control de versiones.
 
-# https://github.com/entropy404Git/practicas1_2.git
